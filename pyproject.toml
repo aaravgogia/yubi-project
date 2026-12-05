@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond-engine"
+version = "0.1.0"
+description = "Deterministic high-precision bond pricing and institutional demand elasticity engine"
+readme = "README.md"
+authors = [{ name = "Taher Batterywala", email = "taherbatterywala1105@gmail.com" }]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==2.1.3",
+    "pytest==8.3.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
